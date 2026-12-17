@@ -1,0 +1,2 @@
+# Data-Mining-and-Data-Warehousing-Framework-for-Bangladeshi-E-Commerce-Customer-Behaviour-Analysis
+This project develops a data warehouse and data mining system to analyse customer purchasing behaviour using 500,000 records. ETL, SQL, K-Means, RFM, Logistic Regression and Random Forest were applied. Results show that recency is the strongest predictor of purchase status, achieving approximately 92% accuracy.
