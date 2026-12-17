@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1,Macro-F1,ROC-AUC
+Logistic Regression (with LastPurchaseDaysAgo),0.9259,0.8947,0.9288,0.9114,0.9239,0.9809
+Random Forest (with LastPurchaseDaysAgo),0.9204,0.8737,0.9422,0.9067,0.9187,0.9785
+Logistic Regression (without LastPurchaseDaysAgo),0.6054,0.5367,0.2785,0.3667,0.5401,0.6297
+Random Forest (without LastPurchaseDaysAgo),0.6044,0.5455,0.2129,0.3063,0.5148,0.627
